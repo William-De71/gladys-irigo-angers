@@ -1,0 +1,18 @@
+Gladys Irigo Angers integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS), the real-time trip updates and the service alerts
+(GTFS-RT) come from the open data of Irigo, the public transport network of
+Angers Loire Métropole (operated by RD Angers, a subsidiary of RATP Dev), published
+on
+https://transport.data.gouv.fr/datasets/angers-loire-metropole-reseau-irigo-gtfs-gtfs-rt-siri
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: Irigo,
+Angers Loire Métropole. The widgets show the source (Irigo) and the time of each
+reading. The files under test/fixtures are extracts of these data, kept under
+the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Irigo, RD Angers, RATP Dev or Angers Loire Métropole.

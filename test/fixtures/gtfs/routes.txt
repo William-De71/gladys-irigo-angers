@@ -1,0 +1,19 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+01,IRIGO,1,TRÉLAZÉ Quantinière - ANGERS Lorraine,,3,008E8C,FFFFFF
+02,IRIGO,2,AVRILLÉ Plateau Mayenne - ST-BARTHÉLEMY Venaiserie,,3,9B1670,FFFFFF
+03,IRIGO,3,MÛRS-ÉRIGNÉ Soland - AVRILLÉ Adézière,,3,F18700,FFFFFF
+04,IRIGO,4,BEAUCOUZÉ L'Hoirie - ANGERS Parc Expo,,3,009EE1,FFFFFF
+06,IRIGO,6,BOUCHEMAINE Chantourteau - ANGERS Jean Moulin,,3,291F6C,FFFFFF
+08,IRIGO,8,BEAUCOUZÉ Haute Roche - LES PONTS-DE-CÉ Moulin Marcille / Sorges,,3,E50076,FFFFFF
+09,IRIGO,9,LES PONTS-DE-CÉ Moulin Marcille - ÉCOUFLANT Éventard,,3,E94F35,FFFFFF
+10,IRIGO,10,TRÉLAZÉ St-Lézin / Trélazé Gare - ANGERS Provins,,3,7263A9,FFFFFF
+11,IRIGO,11,STE-GEMMES Roche Morna - ANGERS Pôle 49 / Bois Rinier,,3,7B5C4D,FFFFFF
+A,IRIGO,A,Roseraie - Avrillé-Ardenne,,0,E30613,FFFFFF
+20,IRIGO,E20,BEAUCOUZÉ L'Atoll - ANGERS Gares Papin,,3,E7343F,FFFFFF
+21,IRIGO,E21,MONTREUIL-JUIGNÉ Domaine du Val - ANGERS Gares Papin,,3,95C11F,FFFFFF
+22,IRIGO,E22,BOUCHEMAINE Chantourteau - ANGERS Gares Papin,,3,C94191,FFFFFF
+40,IRIGO,40,CORNÉ Royale - ANGERS Gare routière Esplanade / Saumuroise / TRÉLAZÉ Gare,,3,7263A9,FFFFFF
+B,IRIGO,B,Monplaisir - Belle-Beille Campus,,0,00569D,FFFFFF
+C,IRIGO,C,Roseraie - Belle-Beille Campus,,0,379E32,FFFFFF
+N1,IRIGO,N1,Ligne de Nuit - ANGERS Ouest,,3,291F6C,FFFFFF
+N2,IRIGO,N2,Ligne de Nuit - ANGERS Est,,3,291F6C,FFFFFF
